@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Data & model artifacts (keep large/raw EEG data out of git)
+*.txt
+*.csv
+*.edf
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.pth
+*.pt
+*.keras
+data/
+datasets/
+outputs/
+logs/
